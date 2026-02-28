@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Legends BangBang</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+    }
+    .hero {
+      background: url('background.webp') no-repeat center center/cover;
+      height: 100vh;
+      color: rgb(232, 235, 244);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    footer {
+      background: #4097b4;
+      color: rgb(43, 106, 146);
+      padding: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Mobile Legends BangBang</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">List of Heroes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Visit</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div>
+    <h1>Welcome to Mobile Legends BangBang ☕</h1>
+    <p class="lead">Mobile Legends: Bang Bang is a 5v5 multiplayer online battle arena (MOBA)
+         game for mobile devices, where teams of players compete to destroy the enemy base using 
+         strategy, teamwork, and hero abilities.</p>
+    <a href="#menu" class="btn btn-warning btn-lg mt-3">Hero List</a>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section class="container py-5" id="menu">
+  <h2 class="text-center mb-4">BEST HEROES</h2>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="saber.webp" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Saber</h5>
+          <p class="card-text">Saber is an Assassin hero in Mobile Legends: Bang Bang (MLBB) known
+             for his burst damage and ability to instantly eliminate squishy targets like marksmen 
+             and mages</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="Miya.webp" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Miya</h5>
+          <p class="card-text">Miya is a Marksman in Mobile Legends: Bang Bang who deals high attack-speed
+             damage and becomes very strong in the late game..</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow">
+        <img src="zilong.png" class="card-img-top">
+        <div class="card-body text-center">
+          <h5 class="card-title">Zilong</h5>
+          <p class="card-text">Zilong in Mobile Legends: Bang Bang: disappears all game… then runs 
+            at you at 1000 speed yelling “HEROES NEVER FADE!”.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="bg-light py-5" id="contact">
+  <div class="container">
+    <h2 class="text-center mb-4">To see more existing hero, click the button below</h2>
+    <form>
+      <div class="row">
+        <div class="col-md-6 mb-3">
+        </div>
+        <div class="col-md-6 mb-3">
+        </div>
+      </div>
+      <div class="mb-3">
+      </div>
+      <div class="text-center">
+        <button class="btn btn-dark">View more Hero</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Mobile Legends BangBang | </p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
